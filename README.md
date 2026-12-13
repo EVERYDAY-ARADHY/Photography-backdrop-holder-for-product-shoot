@@ -7,7 +7,7 @@ A custom-designed, 3D-printable tabletop photography backdrop bracket built for 
 ## Live 3D Demo & Files
 
 * **Interactive 3D CAD Model (Onshape):** https://www.printables.com/model/1954303-photography-backdrop-holder-for-product-shoot
-* **3D Print Files:** Included directly in this repository (`Paper Backdrop Bracket_STL.STL`)
+* **3D Print Files:** Included directly in this repository (`Photography backdrop holder for product shoot.step` and `Photography backdrop holder for product shoot.stl`)
 
 ---
 
